@@ -10,15 +10,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		y77H798Cu+Bwp0RQJRnxb3QJ18w=
+		rG4vW0Vbz/ED6rINUEJ5y/yCa/8=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		XUH8oWkEQkUCw3NG6LEjuar9eS8=
+		ZDxmYhVS+Y2ruy158yirPCW8/8w=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		0Dy9VWj72nbX5zaWpOpkKZMdnL4=
+		2rl5SZFLKeoEs0MVC8h7ODqpm3A=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		0Dy9VWj72nbX5zaWpOpkKZMdnL4=
+		2rl5SZFLKeoEs0MVC8h7ODqpm3A=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		NjJVeuYnOMbkFNC9LhGCyS0JimQ=
+		kKmA+XVgGj0H/iKzTkdgWgCdrvc=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		XUH8oWkEQkUCw3NG6LEjuar9eS8=
+		ZDxmYhVS+Y2ruy158yirPCW8/8w=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		blYHTDjmNAIsXAOcxqUTTS0hvf4=
+		qjQkg7YQMiIf0/yCJDw+VSoEgRA=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		blYHTDjmNAIsXAOcxqUTTS0hvf4=
+		qjQkg7YQMiIf0/yCJDw+VSoEgRA=
 		</data>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		5U0V1us/y0RYosnFEel2343fmws=
+		G3f6Lmz+mCom2KLvtXu/y8JY058=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -74,14 +74,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ekoV49r8fUlEAf42hYPZCSQnrh7VmXtrc2W2aO55JfQ=
+			jjKEA/AY72Vx/lMiP0Bswrh+Fw3inMrEtbFEnGnBgMc=
 			</data>
 		</dict>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JwmJV20NBY53/4/BALFkGrYrFSlGSkCbmX+lX03WO7M=
+			eU4Y/mioIHcmxYx5OnCfVds2G0q6voG/eGHGqv7lFJ0=
 			</data>
 		</dict>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -95,28 +95,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			JwmJV20NBY53/4/BALFkGrYrFSlGSkCbmX+lX03WO7M=
+			eU4Y/mioIHcmxYx5OnCfVds2G0q6voG/eGHGqv7lFJ0=
 			</data>
 		</dict>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QQD7JbyZc7pDIA8IIdafLeTqGLk6OhMgMBMjqMpuR+I=
+			sRj/5rQd9USWqwQN/Gk6oLpNoumadz7Jnnh9fTere6U=
 			</data>
 		</dict>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ekoV49r8fUlEAf42hYPZCSQnrh7VmXtrc2W2aO55JfQ=
+			jjKEA/AY72Vx/lMiP0Bswrh+Fw3inMrEtbFEnGnBgMc=
 			</data>
 		</dict>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0inhvuHiSvw89kE/JtxLy8vFVlAPbuH7sjWDMeTM0Cg=
+			I503+pW3bo9Ars///aR2u6vriiKhQH4kkVYYeDM1C/Y=
 			</data>
 		</dict>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -130,14 +130,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0inhvuHiSvw89kE/JtxLy8vFVlAPbuH7sjWDMeTM0Cg=
+			I503+pW3bo9Ars///aR2u6vriiKhQH4kkVYYeDM1C/Y=
 			</data>
 		</dict>
 		<key>Modules/DriveKitBeaconUtilsModule.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kDZXAxs+2wL2TF2Ua6K5low04RJvzfO7MajWtpOHkbo=
+			upGVSFNpr04PwZ2+PhrGiKlG+LJWmQ5FFP60ejaggBc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
