@@ -388,6 +388,23 @@
         "name": "DriveKitCoreModule",
         "printedName": "DriveKitCoreModule",
         "declKind": "Import",
+        "moduleName": "DriveKitStolenVehicleLocatorModule"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DriveKitStolenVehicleLocatorModule",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "DriveKitCoreModule",
+        "printedName": "DriveKitCoreModule",
+        "declKind": "Import",
         "moduleName": "DriveKitStolenVehicleLocatorModule",
         "declAttributes": [
           "Preconcurrency"
@@ -1602,6 +1619,26 @@
         "moduleName": "DriveKitStolenVehicleLocatorModule"
       },
       {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DriveKitStolenVehicleLocatorModule",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "DriveKitCoreModule",
+        "printedName": "DriveKitCoreModule",
+        "declKind": "Import",
+        "moduleName": "DriveKitStolenVehicleLocatorModule",
+        "declAttributes": [
+          "Preconcurrency"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "DKAddUuidResult",
         "printedName": "DKAddUuidResult",
@@ -2377,109 +2414,6 @@
           },
           {
             "kind": "Function",
-            "name": "startPerformanceMode",
-            "printedName": "startPerformanceMode()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:34DriveKitStolenVehicleLocatorModule0abcdE0C20startPerformanceModeyyF",
-            "mangledName": "$s34DriveKitStolenVehicleLocatorModule0abcdE0C20startPerformanceModeyyF",
-            "moduleName": "DriveKitStolenVehicleLocatorModule",
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "stopPerformanceMode",
-            "printedName": "stopPerformanceMode()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:34DriveKitStolenVehicleLocatorModule0abcdE0C19stopPerformanceModeyyF",
-            "mangledName": "$s34DriveKitStolenVehicleLocatorModule0abcdE0C19stopPerformanceModeyyF",
-            "moduleName": "DriveKitStolenVehicleLocatorModule",
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "beaconsToIgnoreUpdate",
-            "printedName": "beaconsToIgnoreUpdate(beacons:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[DriveKitCoreModule.BeaconData]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "BeaconData",
-                    "printedName": "DriveKitCoreModule.BeaconData",
-                    "usr": "c:@M@DriveKitCoreModule@objc(cs)BeaconData"
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:34DriveKitStolenVehicleLocatorModule0abcdE0C21beaconsToIgnoreUpdate0G0ySay0ab4CoreF010BeaconDataCG_tF",
-            "mangledName": "$s34DriveKitStolenVehicleLocatorModule0abcdE0C21beaconsToIgnoreUpdate0G0ySay0ab4CoreF010BeaconDataCG_tF",
-            "moduleName": "DriveKitStolenVehicleLocatorModule",
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getConfig",
-            "printedName": "getConfig()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "DKConfigStolenVehicleLocator",
-                "printedName": "DriveKitCoreModule.DKConfigStolenVehicleLocator",
-                "usr": "s:18DriveKitCoreModule28DKConfigStolenVehicleLocatorV"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:34DriveKitStolenVehicleLocatorModule0abcdE0C9getConfig0ab4CoreF008DKConfigcdE0VyF",
-            "mangledName": "$s34DriveKitStolenVehicleLocatorModule0abcdE0C9getConfig0ab4CoreF008DKConfigcdE0VyF",
-            "moduleName": "DriveKitStolenVehicleLocatorModule",
-            "declAttributes": [
-              "Final",
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "onVehicleUpdated",
             "printedName": "onVehicleUpdated()",
             "children": [
@@ -2523,13 +2457,6 @@
             "printedName": "DKVehicleUpdatedDelegate",
             "usr": "s:29DriveKitDBVehicleAccessModule24DKVehicleUpdatedDelegateP",
             "mangledName": "$s29DriveKitDBVehicleAccessModule24DKVehicleUpdatedDelegateP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "DKStolenVehicleLocatorModule",
-            "printedName": "DKStolenVehicleLocatorModule",
-            "usr": "s:18DriveKitCoreModule022DKStolenVehicleLocatorD0P",
-            "mangledName": "$s18DriveKitCoreModule022DKStolenVehicleLocatorD0P"
           },
           {
             "kind": "Conformance",
@@ -2596,17 +2523,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "SendableMetatype",
             "printedName": "SendableMetatype",
             "usr": "s:s16SendableMetatypeP",
             "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -2909,6 +2836,13 @@
         ],
         "isExternal": true,
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
           {
             "kind": "Conformance",
             "name": "ContiguousBytes",
@@ -3572,6 +3506,34 @@
   },
   "ConstValues": [
     {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/store\/HighFrequencyReportedBeaconsStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1242,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/store\/HighFrequencyReportedBeaconsStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1247,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/store\/HighFrequencyReportedBeaconsStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1252,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/store\/HighFrequencyReportedBeaconsStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1257,
+      "length": 2,
+      "value": "60"
+    },
+    {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScannerConfigurationManager.swift",
       "kind": "Array",
       "offset": 410,
@@ -3594,64 +3556,57 @@
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScannerConfigurationManager.swift",
-      "kind": "BooleanLiteral",
-      "offset": 581,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScannerConfigurationManager.swift",
       "kind": "Array",
-      "offset": 640,
+      "offset": 623,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScannerConfigurationManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 683,
+      "offset": 665,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScannerConfigurationManager.swift",
+      "kind": "Array",
+      "offset": 724,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScannerConfigurationManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 767,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScannerConfigurationManager.swift",
       "kind": "StringLiteral",
-      "offset": 780,
+      "offset": 868,
       "length": 55,
       "value": "\"StolenVehicleLocatorScannerConfigurationManagerAccess\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/BufferedBeaconsManager.swift",
       "kind": "Array",
-      "offset": 760,
+      "offset": 764,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScanner.swift",
       "kind": "StringLiteral",
-      "offset": 926,
-      "length": 68,
-      "value": "\"drivekit-stolen-vehicle-locator-buffered-beacons-for-csv-recording\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScanner.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1039,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScanner.swift",
-      "kind": "StringLiteral",
-      "offset": 1174,
+      "offset": 1550,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/scanner\/StolenVehicleLocatorScanner.swift",
       "kind": "StringLiteral",
-      "offset": 1296,
+      "offset": 1672,
       "length": 30,
       "value": "\"yyyy-MM-dd'T'HH:mm:ss.SSSxxx\""
     },
@@ -3672,70 +3627,105 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "StringLiteral",
-      "offset": 466,
+      "offset": 471,
       "length": 43,
       "value": "\"drivekit-stolen-vehicle-locator-uuid-list\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "StringLiteral",
-      "offset": 544,
+      "offset": 549,
       "length": 48,
       "value": "\"drivekit-stolen-vehicle-locator-scan-requested\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "StringLiteral",
-      "offset": 629,
+      "offset": 634,
       "length": 50,
       "value": "\"drivekit-stolen-vehicle-locator-buffered-beacons\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "StringLiteral",
-      "offset": 724,
+      "offset": 727,
+      "length": 68,
+      "value": "\"drivekit-stolen-vehicle-locator-buffered-beacons-for-csv-recording\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 843,
+      "length": 71,
+      "value": "\"drivekit-stolen-vehicle-locator-buffered-beacons-for-high-freq-report\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 951,
+      "length": 51,
+      "value": "\"drivekit-stolen-vehicle-locator-high-freq-beacons\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
+      "kind": "StringLiteral",
+      "offset": 1052,
       "length": 44,
       "value": "\"drivekit-stolen-vehicle-locator-monitoring\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "StringLiteral",
-      "offset": 810,
+      "offset": 1138,
       "length": 41,
       "value": "\"drivekit-stolen-vehicle-locator-ranging\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "StringLiteral",
-      "offset": 1143,
+      "offset": 1476,
       "length": 49,
       "value": "\"drivekit-stolen-vehicle-locator-beacon-location\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1543,
+      "offset": 1915,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1582,
+      "offset": 1954,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
       "kind": "IntegerLiteral",
-      "offset": 1643,
+      "offset": 2015,
       "length": 6,
       "value": "21600"
     },
     {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2098,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocatorConstants.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2180,
+      "length": 3,
+      "value": "900"
+    },
+    {
       "filePath": "\/Users\/vagrant\/git\/drivekit-stolen-vehicle-locator\/DriveKitStolenVehicleLocator.swift",
       "kind": "BooleanLiteral",
-      "offset": 7362,
+      "offset": 7457,
       "length": 5,
       "value": "false"
     }

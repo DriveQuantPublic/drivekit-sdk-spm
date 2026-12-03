@@ -6,11 +6,11 @@
 	<dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/DriveKitNetworkingModule</key>
 		<data>
-		FxxAk1tpwexk0pxfY6ZoS6fhqLU=
+		KLdECXo8ICcc7a6Me6tvB1YvXvA=
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Headers/DriveKitNetworkingModule-Swift.h</key>
 		<data>
-		E13xC68Kz49AbI3v6i6xWJTybjQ=
+		ryhaAjb+/U1F+VlLQNCVXWEDkc4=
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Headers/drivekit_networking.h</key>
 		<data>
@@ -18,23 +18,23 @@
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Info.plist</key>
 		<data>
-		09/5Tc4FQaGgy+FSdH+uDUX0+LA=
+		J2S0K6FbTMEDTaH99+VfFhhv6OE=
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		DUWZ8DMgVq/lVvK7jetNghQIG6k=
+		b8QocwxxvEsATItnYIT+wrEpx+o=
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		yP+bq841GKF9lxHPIU3TPZP6n5s=
+		soNp6k8xFk9mRXDW1o+yuU0O1GE=
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		3lQhiZ58DimxyJVPH2CuHYSVt9c=
+		v2gGt1DGW5yqJ2OCyoG0q2QitII=
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		yP+bq841GKF9lxHPIU3TPZP6n5s=
+		soNp6k8xFk9mRXDW1o+yuU0O1GE=
 		</data>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/module.modulemap</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/DriveKitNetworkingModule</key>
 		<data>
-		cxAvRQcxhxhrrfLtkSMoh73IXSU=
+		O0tO2SsArnX2/wQ24b/n1pFixa0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Headers/DriveKitNetworkingModule-Swift.h</key>
 		<data>
-		JqOBLe5E2RhiHbHvr2uSNXkKb0U=
+		piK9ls3Z55RnhBf/CtlxzNtAQis=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Headers/drivekit_networking.h</key>
 		<data>
@@ -58,39 +58,39 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Info.plist</key>
 		<data>
-		pvZYWJYNHP7Vp1dRGbs+gr0iN5k=
+		WtwlKiFU/aKjejA4SOMxeQvC12I=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		DUWZ8DMgVq/lVvK7jetNghQIG6k=
+		b8QocwxxvEsATItnYIT+wrEpx+o=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		TwR6332Wn1KsP3MANIox+cUpB8M=
+		5ZqZWOw8RYXS3JXuY+rPiEzrnkU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0N129MERnBWuLDKo8r4HOTEz41Q=
+		GIRWhkqFTamZKXACRZWASdESw6g=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		TwR6332Wn1KsP3MANIox+cUpB8M=
+		5ZqZWOw8RYXS3JXuY+rPiEzrnkU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		DUWZ8DMgVq/lVvK7jetNghQIG6k=
+		b8QocwxxvEsATItnYIT+wrEpx+o=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		MGT5YpHyPlxoXthBslTsBXzITkw=
+		Gj5k9dDV64FKx/z6bRzyynr2io0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0t+LQM3N04Y3PkUetCv5d3cjMWU=
+		lAMnOjSjFYGNHaJkgm/RzF0mOOo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		MGT5YpHyPlxoXthBslTsBXzITkw=
+		Gj5k9dDV64FKx/z6bRzyynr2io0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/module.modulemap</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/_CodeSignature/CodeResources</key>
 		<data>
-		hLFZMlrJPGgf4p+Z3wgCYH+tTsc=
+		/Pv+JNV2PDea3QdbMVC7hZYINSc=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -111,14 +111,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rCn+Ya5usi6LdJ1UFvsRdpmRv2V1/mIpRjKMDo3HlJw=
+			GEW5EYbpVoSi6pLpASLiafhaBCMWCDbAoRLg0+lMbug=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Headers/DriveKitNetworkingModule-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kNFcsDq46JJLTXVrVVBHcGBcR7RoIupaMWSBAIuDbyQ=
+			lC1GuKycSIpJjZNb1nSB2Wm79mkxusjIooTkq2j/xB8=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Headers/drivekit_networking.h</key>
@@ -132,35 +132,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bjJASxzIzFQ5ZnWoL1aWz8y9o2WwGc5oGUJ3mMSMHSc=
+			MHgY/YL0FLi5EOpxQjhkRIqSMZIimARyZcJf808HDkA=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P0FTMTnkgt9Y/RwUd2VvE3kODQtP1GVU/FpmqAXtzQQ=
+			49XzcMhkK1CYI4t6yN0BlhinMRACq+LlixIe224RqGs=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fLkXY7+G+GS1UsAfpzoNRqU2Bw2JN3rOlURxmSEw8Yk=
+			YBwwa0zTDk411dTS8yowB16JFkYDUQPtD/BfA5ES3mM=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			so56EZ8QkATqAHCR7VR3ntSywuOXfIvOH2PkmaaVJmw=
+			HI82Gh4ZhmaSf5jauAtnL1yLbEKRjraJi/bVef/bfSw=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fLkXY7+G+GS1UsAfpzoNRqU2Bw2JN3rOlURxmSEw8Yk=
+			YBwwa0zTDk411dTS8yowB16JFkYDUQPtD/BfA5ES3mM=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitNetworkingModule.framework/Modules/module.modulemap</key>
@@ -181,14 +181,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VLx4UqDQCivDMhYwgkfajHI8vMn9dJqYKg5ytR3Lmac=
+			pK26mGQjJBEXXtZNeV+SPNdWn5xbdhGGVr8oRFIyzsY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Headers/DriveKitNetworkingModule-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HAtG7HdiIaXAj33bsYrIqz/DYxDgf3ZL4WokNTHltFc=
+			ejOq97ZzkdrPZsBJaL5VBE8Vl9vABpNBjtRXrd9PyDI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Headers/drivekit_networking.h</key>
@@ -202,63 +202,63 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sk3hpU1cbhMqvYFp+fScLBt5llDtsPbEaJYakygHvU4=
+			1E4N8IPcBA50VbfKhJlOAN2SX9QAo/8Kuw1QKw7OkeE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P0FTMTnkgt9Y/RwUd2VvE3kODQtP1GVU/FpmqAXtzQQ=
+			49XzcMhkK1CYI4t6yN0BlhinMRACq+LlixIe224RqGs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hqBSdsRqnKoKpIO3tI2yvWP+38LxfBb52Sko7PPAhPI=
+			7+CXJRAaZlH04oiRhSvKMLknSrCHHWFMLx2v8i6Jcm8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tlN3Ym8v6q/l/nqHfCOsApeh/Du607X5MS4JXWAV3jE=
+			l+gDAaLceAQbks9snygp3XsByoqhnX3jmD1I5C2/VV0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hqBSdsRqnKoKpIO3tI2yvWP+38LxfBb52Sko7PPAhPI=
+			7+CXJRAaZlH04oiRhSvKMLknSrCHHWFMLx2v8i6Jcm8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P0FTMTnkgt9Y/RwUd2VvE3kODQtP1GVU/FpmqAXtzQQ=
+			49XzcMhkK1CYI4t6yN0BlhinMRACq+LlixIe224RqGs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/xnfvfSQ4ul30Go25/PgfLH+pkzbf/ondOSOdczBaPM=
+			BOjlL/ueYRsgd2MwzHQFMq/0bKUMapgS5FHwUioiN8M=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5o6igNIAwo2T8XkudNtXl9wc6JCummBd8AVLjrSfCiM=
+			vHq1kCBKjW6BdeRA/yDFqpTDIHI9CNkNmS695VgDFdw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/DriveKitNetworkingModule.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/xnfvfSQ4ul30Go25/PgfLH+pkzbf/ondOSOdczBaPM=
+			BOjlL/ueYRsgd2MwzHQFMq/0bKUMapgS5FHwUioiN8M=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitNetworkingModule.framework/Modules/module.modulemap</key>
@@ -279,7 +279,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TdJgwjvs/NKPwHm0MP23bw1as7BEbIrnZ6aD/kyJ/Qg=
+			miVsQOBbiUtJsdlmTR4f8I4Rvg/EEf7ayoBzrOdNNI8=
 			</data>
 		</dict>
 	</dict>
