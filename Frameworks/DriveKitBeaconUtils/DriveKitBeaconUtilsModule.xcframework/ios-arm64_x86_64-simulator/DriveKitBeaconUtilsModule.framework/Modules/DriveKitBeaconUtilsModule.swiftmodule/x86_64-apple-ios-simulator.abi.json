@@ -153,20 +153,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -202,51 +188,42 @@
         "moduleName": "DriveKitBeaconUtilsModule"
       },
       {
-        "kind": "Import",
-        "name": "DriveKitRegionMonitoringUtilsModule",
-        "printedName": "DriveKitRegionMonitoringUtilsModule",
-        "declKind": "Import",
-        "moduleName": "DriveKitBeaconUtilsModule",
-        "declAttributes": [
-          "Preconcurrency"
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "DKBeaconScanner",
         "printedName": "DKBeaconScanner",
         "children": [
           {
             "kind": "Var",
-            "name": "beacons",
-            "printedName": "beacons",
+            "name": "beaconConfigList",
+            "printedName": "beaconConfigList",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "AsyncStream",
-                "printedName": "_Concurrency.AsyncStream<DriveKitRegionMonitoringUtilsModule.DKBeaconScanResults>",
+                "name": "Array",
+                "printedName": "[any DriveKitBeaconUtilsModule.DKBeaconConfig]",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "DKBeaconScanResults",
-                    "printedName": "DriveKitRegionMonitoringUtilsModule.DKBeaconScanResults",
-                    "usr": "s:35DriveKitRegionMonitoringUtilsModule19DKBeaconScanResultsC"
+                    "name": "DKBeaconConfig",
+                    "printedName": "any DriveKitBeaconUtilsModule.DKBeaconConfig",
+                    "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig"
                   }
                 ],
-                "usr": "s:ScS"
+                "usr": "s:Sa"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC7beaconsScSy0ab16RegionMonitoringdE00F11ScanResultsCGvp",
-            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC7beaconsScSy0ab16RegionMonitoringdE00F11ScanResultsCGvp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(cpy)beaconConfigList",
+            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC16beaconConfigListSayAA0fI0_pGvpZ",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "static": true,
             "declAttributes": [
+              "HasInitialValue",
               "Final",
-              "Custom",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "ObjC"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -256,101 +233,91 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "AsyncStream",
-                    "printedName": "_Concurrency.AsyncStream<DriveKitRegionMonitoringUtilsModule.DKBeaconScanResults>",
+                    "name": "Array",
+                    "printedName": "[any DriveKitBeaconUtilsModule.DKBeaconConfig]",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "DKBeaconScanResults",
-                        "printedName": "DriveKitRegionMonitoringUtilsModule.DKBeaconScanResults",
-                        "usr": "s:35DriveKitRegionMonitoringUtilsModule19DKBeaconScanResultsC"
+                        "name": "DKBeaconConfig",
+                        "printedName": "any DriveKitBeaconUtilsModule.DKBeaconConfig",
+                        "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig"
                       }
                     ],
-                    "usr": "s:ScS"
+                    "usr": "s:Sa"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC7beaconsScSy0ab16RegionMonitoringdE00F11ScanResultsCGvg",
-                "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC7beaconsScSy0ab16RegionMonitoringdE00F11ScanResultsCGvg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(cm)beaconConfigList",
+                "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC16beaconConfigListSayAA0fI0_pGvgZ",
                 "moduleName": "DriveKitBeaconUtilsModule",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[any DriveKitBeaconUtilsModule.DKBeaconConfig]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DKBeaconConfig",
+                        "printedName": "any DriveKitBeaconUtilsModule.DKBeaconConfig",
+                        "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(cm)setBeaconConfigList:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC16beaconConfigListSayAA0fI0_pGvsZ",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC16beaconConfigListSayAA0fI0_pGvMZ",
+                "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC16beaconConfigListSayAA0fI0_pGvMZ",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "static": true,
                 "implicit": true,
                 "declAttributes": [
                   "Final"
                 ],
-                "accessorKind": "get"
+                "accessorKind": "_modify"
               }
             ]
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "DKBeaconScanner",
-                "printedName": "DriveKitBeaconUtilsModule.DKBeaconScanner",
-                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(im)init",
-            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerCACycfc",
-            "moduleName": "DriveKitBeaconUtilsModule",
-            "overriding": true,
-            "objc_name": "init",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Custom",
-              "Override",
-              "AccessControl"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "startBeaconScanWithRMU",
-            "printedName": "startBeaconScanWithRMU(beacons:useMajorMinor:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[DriveKitBeaconUtilsModule.DKBeacon]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBeacon",
-                    "printedName": "DriveKitBeaconUtilsModule.DKBeacon",
-                    "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon"
-                  }
-                ],
-                "usr": "s:Sa"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC11ScanWithRMU7beacons13useMajorMinorySayAA0F0CG_SbtF",
-            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC11ScanWithRMU7beacons13useMajorMinorySayAA0F0CG_SbtF",
-            "moduleName": "DriveKitBeaconUtilsModule",
-            "intro_iOS": "17.0",
-            "declAttributes": [
-              "Custom",
-              "AccessControl",
-              "Available",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -410,36 +377,14 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC4Scan7beacons13useMajorMinor10completionySayAA0F0CG_SbySaySo8CLBeaconCGYbScMYcctF",
-            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC4Scan7beacons13useMajorMinor10completionySayAA0F0CG_SbySaySo8CLBeaconCGYbScMYcctF",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(im)startBeaconScanWithBeacons:useMajorMinor:completion:",
+            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC4Scan7beacons13useMajorMinor10completionySayAA0F0CG_SbySaySo8CLBeaconCGctF",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "startBeaconScanWithBeacons:useMajorMinor:completion:",
             "declAttributes": [
-              "Custom",
               "AccessControl",
-              "Available"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "stopBeaconScanWithRMU",
-            "printedName": "stopBeaconScanWithRMU()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC04stopC11ScanWithRMUyyF",
-            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC04stopC11ScanWithRMUyyF",
-            "moduleName": "DriveKitBeaconUtilsModule",
-            "intro_iOS": "17.0",
-            "declAttributes": [
-              "Custom",
-              "AccessControl",
-              "Available"
+              "ObjC",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -455,25 +400,39 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC04stopC4ScanyyF",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(im)stopBeaconScan",
             "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC04stopC4ScanyyF",
             "moduleName": "DriveKitBeaconUtilsModule",
             "declAttributes": [
-              "Custom",
               "AccessControl",
-              "Available"
+              "ObjC"
             ],
             "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
             "name": "startBeaconInfoScan",
-            "printedName": "startBeaconInfoScan(completion:)",
+            "printedName": "startBeaconInfoScan(configurations:completion:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Void",
                 "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[any DriveKitBeaconUtilsModule.DKBeaconConfig]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DKBeaconConfig",
+                    "printedName": "any DriveKitBeaconUtilsModule.DKBeaconConfig",
+                    "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sa"
               },
               {
                 "kind": "TypeFunc",
@@ -495,13 +454,168 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC8InfoScan10completionyyAA0cI6ResultOYbScMYcc_tF",
-            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC8InfoScan10completionyyAA0cI6ResultOYbScMYcc_tF",
+            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC8InfoScan14configurations10completionySayAA0F6Config_pG_yAA0cI6ResultOctF",
+            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC05startC8InfoScan14configurations10completionySayAA0F6Config_pG_yAA0cI6ResultOctF",
             "moduleName": "DriveKitBeaconUtilsModule",
             "declAttributes": [
-              "Custom",
               "AccessControl",
               "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "objc_startBeaconInfoScan",
+            "printedName": "objc_startBeaconInfoScan(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Int, Swift.Double, Swift.Double, Swift.Int, Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(Swift.Int, Swift.Double, Swift.Double, Swift.Int, Swift.Bool)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(im)startBeaconInfoScan:",
+            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC010objc_startC8InfoScan10completionyySi_S2dSiSbtc_tF",
+            "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "startBeaconInfoScan:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "objc_startBeaconInfoRetrieval",
+            "printedName": "objc_startBeaconInfoRetrieval(configurations:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[any DriveKitBeaconUtilsModule.DKBeaconConfig]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DKBeaconConfig",
+                    "printedName": "any DriveKitBeaconUtilsModule.DKBeaconConfig",
+                    "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Int, Swift.Double, Swift.Double, Swift.Int, Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(Swift.Int, Swift.Double, Swift.Double, Swift.Int, Swift.Bool)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(im)startBeaconInfoRetrievalWithConfigurations:completion:",
+            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC010objc_startC13InfoRetrieval14configurations10completionySayAA0F6Config_pG_ySi_S2dSiSbtctF",
+            "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "startBeaconInfoRetrievalWithConfigurations:completion:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -517,14 +631,40 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC04stopC8InfoScanyyF",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(im)stopBeaconInfoScan",
             "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC04stopC8InfoScanyyF",
             "moduleName": "DriveKitBeaconUtilsModule",
             "declAttributes": [
-              "Custom",
-              "AccessControl"
+              "AccessControl",
+              "ObjC"
             ],
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DKBeaconScanner",
+                "printedName": "DriveKitBeaconUtilsModule.DKBeaconScanner",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeaconScanner(im)init",
+            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerCACycfc",
+            "moduleName": "DriveKitBeaconUtilsModule",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
           },
           {
             "kind": "Function",
@@ -571,7 +711,6 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
-              "Custom",
               "AccessControl"
             ],
             "isFromExtension": true,
@@ -602,7 +741,6 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
-              "Custom",
               "AccessControl"
             ],
             "isFromExtension": true,
@@ -664,35 +802,6 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
-              "Custom",
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "beaconDetected",
-            "printedName": "beaconDetected(beaconScanResults:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "DKBeaconScanResults",
-                "printedName": "DriveKitRegionMonitoringUtilsModule.DKBeaconScanResults",
-                "usr": "s:35DriveKitRegionMonitoringUtilsModule19DKBeaconScanResultsC"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:25DriveKitBeaconUtilsModule15DKBeaconScannerC14beaconDetected0H11ScanResultsy0ab16RegionMonitoringdE00fjK0C_tF",
-            "mangledName": "$s25DriveKitBeaconUtilsModule15DKBeaconScannerC14beaconDetected0H11ScanResultsy0ab16RegionMonitoringdE00fjK0C_tF",
-            "moduleName": "DriveKitBeaconUtilsModule",
-            "declAttributes": [
-              "Nonisolated",
               "AccessControl"
             ],
             "isFromExtension": true,
@@ -705,7 +814,6 @@
         "moduleName": "DriveKitBeaconUtilsModule",
         "declAttributes": [
           "AccessControl",
-          "Custom",
           "ObjC"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -714,13 +822,6 @@
           "ObjectiveC.NSObject"
         ],
         "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "DKBeaconScanResultsDelegate",
-            "printedName": "DKBeaconScanResultsDelegate",
-            "usr": "s:35DriveKitRegionMonitoringUtilsModule27DKBeaconScanResultsDelegateP",
-            "mangledName": "$s35DriveKitRegionMonitoringUtilsModule27DKBeaconScanResultsDelegateP"
-          },
           {
             "kind": "Conformance",
             "name": "_KeyValueCodingAndObserving",
@@ -783,13 +884,6 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -821,10 +915,13 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP11serviceUuidSSvp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig(py)serviceUuid",
             "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP11serviceUuidSSvp",
             "moduleName": "DriveKitBeaconUtilsModule",
             "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -839,12 +936,15 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP11serviceUuidSSvg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig(im)serviceUuid",
                 "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP11serviceUuidSSvg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "genericSig": "<τ_0_0 where τ_0_0 : DriveKitBeaconUtilsModule.DKBeaconConfig>",
                 "sugared_genericSig": "<Self where Self : DriveKitBeaconUtilsModule.DKBeaconConfig>",
                 "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
                 "reqNewWitnessTableEntry": true,
                 "accessorKind": "get"
               }
@@ -863,10 +963,13 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP29batteryLevelPositionInServiceSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig(py)batteryLevelPositionInService",
             "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP29batteryLevelPositionInServiceSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
             "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -881,12 +984,15 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP29batteryLevelPositionInServiceSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig(im)batteryLevelPositionInService",
                 "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP29batteryLevelPositionInServiceSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "genericSig": "<τ_0_0 where τ_0_0 : DriveKitBeaconUtilsModule.DKBeaconConfig>",
                 "sugared_genericSig": "<Self where Self : DriveKitBeaconUtilsModule.DKBeaconConfig>",
                 "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
                 "reqNewWitnessTableEntry": true,
                 "accessorKind": "get"
               }
@@ -905,10 +1011,13 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP14rssiAtOneMeterSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig(py)rssiAtOneMeter",
             "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP14rssiAtOneMeterSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
             "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -923,12 +1032,15 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP14rssiAtOneMeterSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig(im)rssiAtOneMeter",
                 "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP14rssiAtOneMeterSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "genericSig": "<τ_0_0 where τ_0_0 : DriveKitBeaconUtilsModule.DKBeaconConfig>",
                 "sugared_genericSig": "<Self where Self : DriveKitBeaconUtilsModule.DKBeaconConfig>",
                 "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
                 "reqNewWitnessTableEntry": true,
                 "accessorKind": "get"
               }
@@ -936,13 +1048,14 @@
           }
         ],
         "declKind": "Protocol",
-        "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP",
+        "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig",
         "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP",
         "moduleName": "DriveKitBeaconUtilsModule",
-        "genericSig": "<τ_0_0 : Swift.Sendable>",
-        "sugared_genericSig": "<Self : Swift.Sendable>",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "ObjC"
         ],
         "conformances": [
           {
@@ -958,20 +1071,6 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -993,16 +1092,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C11serviceUuidSSvp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(py)serviceUuid",
             "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C11serviceUuidSSvp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "serviceUuid",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1018,14 +1117,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C11serviceUuidSSvg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(im)serviceUuid",
                 "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C11serviceUuidSSvg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "serviceUuid",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(im)setServiceUuid:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C11serviceUuidSSvs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C11serviceUuidSSvM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C11serviceUuidSSvM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1042,16 +1187,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C29batteryLevelPositionInServiceSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(py)batteryLevelPositionInService",
             "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C29batteryLevelPositionInServiceSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "batteryLevelPositionInService",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1067,14 +1212,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C29batteryLevelPositionInServiceSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(im)batteryLevelPositionInService",
                 "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C29batteryLevelPositionInServiceSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "batteryLevelPositionInService",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(im)setBatteryLevelPositionInService:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C29batteryLevelPositionInServiceSivs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C29batteryLevelPositionInServiceSivM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C29batteryLevelPositionInServiceSivM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1091,16 +1282,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C14rssiAtOneMeterSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(py)rssiAtOneMeter",
             "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C14rssiAtOneMeterSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "rssiAtOneMeter",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1116,14 +1307,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C14rssiAtOneMeterSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(im)rssiAtOneMeter",
                 "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C14rssiAtOneMeterSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "rssiAtOneMeter",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktBeacon(im)setRssiAtOneMeter:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C14rssiAtOneMeterSivs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule09DKKontaktC0C14rssiAtOneMeterSivM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C14rssiAtOneMeterSivM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1159,10 +1396,9 @@
         "mangledName": "$s25DriveKitBeaconUtilsModule09DKKontaktC0C",
         "moduleName": "DriveKitBeaconUtilsModule",
         "declAttributes": [
-          "Final",
           "AccessControl",
-          "RawDocComment",
-          "ObjC"
+          "ObjC",
+          "RawDocComment"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
         "inheritsConvenienceInitializers": true,
@@ -1174,7 +1410,7 @@
             "kind": "Conformance",
             "name": "DKBeaconConfig",
             "printedName": "DKBeaconConfig",
-            "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig",
             "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP"
           },
           {
@@ -1239,20 +1475,6 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -1274,16 +1496,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C11serviceUuidSSvp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(py)serviceUuid",
             "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C11serviceUuidSSvp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "serviceUuid",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1299,14 +1521,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C11serviceUuidSSvg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(im)serviceUuid",
                 "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C11serviceUuidSSvg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "serviceUuid",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(im)setServiceUuid:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C11serviceUuidSSvs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C11serviceUuidSSvM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C11serviceUuidSSvM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1323,16 +1591,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C29batteryLevelPositionInServiceSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(py)batteryLevelPositionInService",
             "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C29batteryLevelPositionInServiceSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "batteryLevelPositionInService",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1348,14 +1616,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C29batteryLevelPositionInServiceSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(im)batteryLevelPositionInService",
                 "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C29batteryLevelPositionInServiceSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "batteryLevelPositionInService",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(im)setBatteryLevelPositionInService:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C29batteryLevelPositionInServiceSivs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C29batteryLevelPositionInServiceSivM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C29batteryLevelPositionInServiceSivM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1372,16 +1686,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C14rssiAtOneMeterSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(py)rssiAtOneMeter",
             "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C14rssiAtOneMeterSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "rssiAtOneMeter",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1397,14 +1711,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C14rssiAtOneMeterSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(im)rssiAtOneMeter",
                 "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C14rssiAtOneMeterSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "rssiAtOneMeter",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKKontaktProBeacon(im)setRssiAtOneMeter:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C14rssiAtOneMeterSivs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule012DKKontaktProC0C14rssiAtOneMeterSivM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C14rssiAtOneMeterSivM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1440,7 +1800,6 @@
         "mangledName": "$s25DriveKitBeaconUtilsModule012DKKontaktProC0C",
         "moduleName": "DriveKitBeaconUtilsModule",
         "declAttributes": [
-          "Final",
           "AccessControl",
           "ObjC"
         ],
@@ -1454,7 +1813,7 @@
             "kind": "Conformance",
             "name": "DKBeaconConfig",
             "printedName": "DKBeaconConfig",
-            "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig",
             "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP"
           },
           {
@@ -1519,20 +1878,6 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -1582,16 +1927,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C11serviceUuidSSvp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(py)serviceUuid",
             "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C11serviceUuidSSvp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "serviceUuid",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1607,14 +1952,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C11serviceUuidSSvg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(im)serviceUuid",
                 "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C11serviceUuidSSvg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "serviceUuid",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(im)setServiceUuid:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C11serviceUuidSSvs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C11serviceUuidSSvM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C11serviceUuidSSvM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1631,16 +2022,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C29batteryLevelPositionInServiceSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(py)batteryLevelPositionInService",
             "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C29batteryLevelPositionInServiceSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "batteryLevelPositionInService",
             "declAttributes": [
               "HasInitialValue",
-              "Final",
+              "ObjC",
               "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -1656,14 +2047,60 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C29batteryLevelPositionInServiceSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(im)batteryLevelPositionInService",
                 "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C29batteryLevelPositionInServiceSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
+                "objc_name": "batteryLevelPositionInService",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(im)setBatteryLevelPositionInService:",
+                "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C29batteryLevelPositionInServiceSivs",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C29batteryLevelPositionInServiceSivM",
+                "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C29batteryLevelPositionInServiceSivM",
+                "moduleName": "DriveKitBeaconUtilsModule",
+                "implicit": true,
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -1680,11 +2117,12 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C14rssiAtOneMeterSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(py)rssiAtOneMeter",
             "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C14rssiAtOneMeterSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "rssiAtOneMeter",
             "declAttributes": [
-              "Final",
+              "ObjC",
               "AccessControl"
             ],
             "accessors": [
@@ -1701,11 +2139,12 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule010DKFeasycomC0C14rssiAtOneMeterSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKFeasycomBeacon(im)rssiAtOneMeter",
                 "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C14rssiAtOneMeterSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
+                "objc_name": "rssiAtOneMeter",
                 "declAttributes": [
-                  "Final"
+                  "ObjC"
                 ],
                 "accessorKind": "get"
               }
@@ -1743,10 +2182,9 @@
         "mangledName": "$s25DriveKitBeaconUtilsModule010DKFeasycomC0C",
         "moduleName": "DriveKitBeaconUtilsModule",
         "declAttributes": [
-          "Final",
           "AccessControl",
-          "RawDocComment",
-          "ObjC"
+          "ObjC",
+          "RawDocComment"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
         "superclassNames": [
@@ -1757,7 +2195,7 @@
             "kind": "Conformance",
             "name": "DKBeaconConfig",
             "printedName": "DKBeaconConfig",
-            "usr": "s:25DriveKitBeaconUtilsModule14DKBeaconConfigP",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(pl)DKBeaconConfig",
             "mangledName": "$s25DriveKitBeaconUtilsModule14DKBeaconConfigP"
           },
           {
@@ -1822,20 +2260,6 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -1875,13 +2299,14 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC8uniqueIdSSSgvp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(py)uniqueId",
             "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC8uniqueIdSSSgvp",
             "moduleName": "DriveKitBeaconUtilsModule",
             "declAttributes": [
               "Final",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "ObjC"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -1907,12 +2332,13 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC8uniqueIdSSSgvg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(im)uniqueId",
                 "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC8uniqueIdSSSgvg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
                 "declAttributes": [
-                  "Final"
+                  "Final",
+                  "ObjC"
                 ],
                 "accessorKind": "get"
               }
@@ -1931,13 +2357,14 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC13proximityUuidSSvp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(py)proximityUuid",
             "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC13proximityUuidSSvp",
             "moduleName": "DriveKitBeaconUtilsModule",
             "declAttributes": [
               "Final",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "ObjC"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -1955,12 +2382,13 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC13proximityUuidSSvg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(im)proximityUuid",
                 "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC13proximityUuidSSvg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
                 "declAttributes": [
-                  "Final"
+                  "Final",
+                  "ObjC"
                 ],
                 "accessorKind": "get"
               }
@@ -1979,13 +2407,14 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC5majorSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(py)major",
             "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC5majorSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
             "declAttributes": [
               "Final",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "ObjC"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -2003,12 +2432,13 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC5majorSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(im)major",
                 "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC5majorSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
                 "declAttributes": [
-                  "Final"
+                  "Final",
+                  "ObjC"
                 ],
                 "accessorKind": "get"
               }
@@ -2027,13 +2457,14 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC5minorSivp",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(py)minor",
             "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC5minorSivp",
             "moduleName": "DriveKitBeaconUtilsModule",
             "declAttributes": [
               "Final",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "ObjC"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -2051,12 +2482,13 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC5minorSivg",
+                "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(im)minor",
                 "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC5minorSivg",
                 "moduleName": "DriveKitBeaconUtilsModule",
                 "implicit": true,
                 "declAttributes": [
-                  "Final"
+                  "Final",
+                  "ObjC"
                 ],
                 "accessorKind": "get"
               }
@@ -2107,11 +2539,13 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:25DriveKitBeaconUtilsModule8DKBeaconC8uniqueId13proximityUuid5major5minorACSSSg_SSS2itcfc",
+            "usr": "c:@M@DriveKitBeaconUtilsModule@objc(cs)DKBeacon(im)initWithUniqueId:proximityUuid:major:minor:",
             "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC8uniqueId13proximityUuid5major5minorACSSSg_SSS2itcfc",
             "moduleName": "DriveKitBeaconUtilsModule",
+            "objc_name": "initWithUniqueId:proximityUuid:major:minor:",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "ObjC"
             ],
             "init_kind": "Designated"
           },
@@ -2147,7 +2581,6 @@
         "mangledName": "$s25DriveKitBeaconUtilsModule8DKBeaconC",
         "moduleName": "DriveKitBeaconUtilsModule",
         "declAttributes": [
-          "Final",
           "AccessControl",
           "ObjC"
         ],
@@ -2218,20 +2651,6 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -2251,85 +2670,71 @@
   "ConstValues": [
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconScanner.swift",
-      "kind": "StringLiteral",
-      "offset": 460,
-      "length": 16,
-      "value": "\"BU-beacon-scan\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconScanner.swift",
       "kind": "BooleanLiteral",
-      "offset": 849,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconScanner.swift",
-      "kind": "BooleanLiteral",
-      "offset": 906,
+      "offset": 835,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "StringLiteral",
-      "offset": 489,
+      "offset": 485,
       "length": 6,
       "value": "\"D00D\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 548,
+      "offset": 544,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 587,
+      "offset": 583,
       "length": 3,
       "value": "-81"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "StringLiteral",
-      "offset": 697,
+      "offset": 693,
       "length": 6,
       "value": "\"FE6A\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 756,
+      "offset": 752,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 795,
+      "offset": 791,
       "length": 3,
       "value": "-81"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 966,
+      "offset": 962,
       "length": 3,
       "value": "-65"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "StringLiteral",
-      "offset": 1050,
+      "offset": 1046,
       "length": 6,
       "value": "\"FFF0\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-beacon-utils\/DKBeaconConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 1109,
+      "offset": 1105,
       "length": 2,
       "value": "10"
     },

@@ -398,8 +398,8 @@
           },
           {
             "kind": "Function",
-            "name": "locationManagerDidChangeAuthorization",
-            "printedName": "locationManagerDidChangeAuthorization(_:)",
+            "name": "locationManager",
+            "printedName": "locationManager(_:didChangeAuthorization:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -411,13 +411,19 @@
                 "name": "CLLocationManager",
                 "printedName": "CoreLocation.CLLocationManager",
                 "usr": "c:objc(cs)CLLocationManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CLAuthorizationStatus",
+                "printedName": "CoreLocation.CLAuthorizationStatus",
+                "usr": "c:@E@CLAuthorizationStatus"
               }
             ],
             "declKind": "Func",
-            "usr": "c:@CM@DriveKitLocationUtilsModule@objc(cs)DKLocationManager(im)locationManagerDidChangeAuthorization:",
-            "mangledName": "$s27DriveKitLocationUtilsModule17DKLocationManagerC08locationG22DidChangeAuthorizationyySo010CLLocationG0CF",
+            "usr": "c:@CM@DriveKitLocationUtilsModule@objc(cs)DKLocationManager(im)locationManager:didChangeAuthorizationStatus:",
+            "mangledName": "$s27DriveKitLocationUtilsModule17DKLocationManagerC08locationG0_22didChangeAuthorizationySo010CLLocationG0C_So21CLAuthorizationStatusVtF",
             "moduleName": "DriveKitLocationUtilsModule",
-            "objc_name": "locationManagerDidChangeAuthorization:",
+            "objc_name": "locationManager:didChangeAuthorizationStatus:",
             "declAttributes": [
               "Dynamic",
               "ObjC",
@@ -1189,7 +1195,7 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-location-utils\/DKLocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 12000,
+      "offset": 11743,
       "length": 2,
       "value": "30"
     },

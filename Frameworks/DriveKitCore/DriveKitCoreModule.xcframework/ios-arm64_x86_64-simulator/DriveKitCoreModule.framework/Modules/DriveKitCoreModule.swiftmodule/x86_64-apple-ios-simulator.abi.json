@@ -19471,96 +19471,6 @@
             "funcSelfKind": "NonMutating"
           },
           {
-            "kind": "Function",
-            "name": "isEqual",
-            "printedName": "isEqual(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Any?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "ProtocolComposition",
-                    "printedName": "Any"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@DriveKitCoreModule@objc(cs)BeaconData(im)isEqual:",
-            "mangledName": "$s18DriveKitCoreModule10BeaconDataC7isEqualySbypSgF",
-            "moduleName": "DriveKitCoreModule",
-            "overriding": true,
-            "objc_name": "isEqual:",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override",
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Var",
-            "name": "hash",
-            "printedName": "hash",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "c:@M@DriveKitCoreModule@objc(cs)BeaconData(py)hash",
-            "mangledName": "$s18DriveKitCoreModule10BeaconDataC4hashSivp",
-            "moduleName": "DriveKitCoreModule",
-            "overriding": true,
-            "objc_name": "hash",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Override",
-              "AccessControl"
-            ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "c:@M@DriveKitCoreModule@objc(cs)BeaconData(im)hash",
-                "mangledName": "$s18DriveKitCoreModule10BeaconDataC4hashSivg",
-                "moduleName": "DriveKitCoreModule",
-                "overriding": true,
-                "objc_name": "hash",
-                "declAttributes": [
-                  "Dynamic",
-                  "ObjC"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -22031,797 +21941,27 @@
           },
           {
             "kind": "Var",
-            "name": "locationUtils",
-            "printedName": "locationUtils",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvs",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13locationUtilsAA06DKBaseD0_pSgvM",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "driverData",
-            "printedName": "driverData",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvs",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC10driverDataAA06DKBaseD0_pSgvM",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "driverAchievement",
-            "printedName": "driverAchievement",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvs",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC17driverAchievementAA06DKBaseD0_pSgvM",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "challenge",
-            "printedName": "challenge",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvs",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC9challengeAA06DKBaseD0_pSgvM",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "coaching",
-            "printedName": "coaching",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvs",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC8coachingAA06DKBaseD0_pSgvM",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "group",
-            "printedName": "group",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvs",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC5groupAA06DKBaseD0_pSgvM",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "tripSimulator",
-            "printedName": "tripSimulator",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvs",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC13tripSimulatorAA06DKBaseD0_pSgvM",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
             "name": "regionMonitoringManager",
             "printedName": "regionMonitoringManager",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
+                "printedName": "(any DriveKitCoreModule.DKRegionMonitoringModule)?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "DKBaseModule",
-                    "printedName": "any DriveKitCoreModule.DKBaseModule",
-                    "usr": "s:18DriveKitCoreModule06DKBaseD0P"
+                    "name": "DKRegionMonitoringModule",
+                    "printedName": "any DriveKitCoreModule.DKRegionMonitoringModule",
+                    "usr": "s:18DriveKitCoreModule018DKRegionMonitoringD0P"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvp",
-            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvp",
+            "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvp",
+            "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvp",
             "moduleName": "DriveKitCoreModule",
             "declAttributes": [
               "HasInitialValue",
@@ -22838,21 +21978,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
+                    "printedName": "(any DriveKitCoreModule.DKRegionMonitoringModule)?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
+                        "name": "DKRegionMonitoringModule",
+                        "printedName": "any DriveKitCoreModule.DKRegionMonitoringModule",
+                        "usr": "s:18DriveKitCoreModule018DKRegionMonitoringD0P"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvg",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvg",
+                "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvg",
+                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvg",
                 "moduleName": "DriveKitCoreModule",
                 "implicit": true,
                 "accessorKind": "get"
@@ -22870,21 +22010,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "(any DriveKitCoreModule.DKBaseModule)?",
+                    "printedName": "(any DriveKitCoreModule.DKRegionMonitoringModule)?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "DKBaseModule",
-                        "printedName": "any DriveKitCoreModule.DKBaseModule",
-                        "usr": "s:18DriveKitCoreModule06DKBaseD0P"
+                        "name": "DKRegionMonitoringModule",
+                        "printedName": "any DriveKitCoreModule.DKRegionMonitoringModule",
+                        "usr": "s:18DriveKitCoreModule018DKRegionMonitoringD0P"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvs",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvs",
+                "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvs",
+                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvs",
                 "moduleName": "DriveKitCoreModule",
                 "implicit": true,
                 "accessorKind": "set"
@@ -22901,8 +22041,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvM",
-                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA06DKBaseD0_pSgvM",
+                "usr": "s:18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvM",
+                "mangledName": "$s18DriveKitCoreModule15DKModuleManagerC016regionMonitoringF0AA08DKRegionhD0_pSgvM",
                 "moduleName": "DriveKitCoreModule",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -23042,78 +22182,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "DKBaseModule",
-        "printedName": "DKBaseModule",
-        "children": [
-          {
-            "kind": "Function",
-            "name": "reset",
-            "printedName": "reset()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule06DKBaseD0P5resetyyF",
-            "mangledName": "$s18DriveKitCoreModule06DKBaseD0P5resetyyF",
-            "moduleName": "DriveKitCoreModule",
-            "genericSig": "<τ_0_0 where τ_0_0 : DriveKitCoreModule.DKBaseModule>",
-            "sugared_genericSig": "<Self where Self : DriveKitCoreModule.DKBaseModule>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "clearSessionData",
-            "printedName": "clearSessionData()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule06DKBaseD0P16clearSessionDatayyF",
-            "mangledName": "$s18DriveKitCoreModule06DKBaseD0P16clearSessionDatayyF",
-            "moduleName": "DriveKitCoreModule",
-            "genericSig": "<τ_0_0 where τ_0_0 : DriveKitCoreModule.DKBaseModule>",
-            "sugared_genericSig": "<Self where Self : DriveKitCoreModule.DKBaseModule>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Protocol",
-        "usr": "s:18DriveKitCoreModule06DKBaseD0P",
-        "mangledName": "$s18DriveKitCoreModule06DKBaseD0P",
-        "moduleName": "DriveKitCoreModule",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
           }
         ]
       },
@@ -23275,8 +22343,6 @@
         "usr": "s:18DriveKitCoreModule014DKTripAnalysisD0P",
         "mangledName": "$s18DriveKitCoreModule014DKTripAnalysisD0P",
         "moduleName": "DriveKitCoreModule",
-        "genericSig": "<τ_0_0 : DriveKitCoreModule.DKBaseModule>",
-        "sugared_genericSig": "<Self : DriveKitCoreModule.DKBaseModule>",
         "declAttributes": [
           "AccessControl"
         ],
@@ -23294,13 +22360,6 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "DKBaseModule",
-            "printedName": "DKBaseModule",
-            "usr": "s:18DriveKitCoreModule06DKBaseD0P",
-            "mangledName": "$s18DriveKitCoreModule06DKBaseD0P"
           }
         ]
       },
@@ -23626,8 +22685,6 @@
         "usr": "s:18DriveKitCoreModule09DKVehicleD0P",
         "mangledName": "$s18DriveKitCoreModule09DKVehicleD0P",
         "moduleName": "DriveKitCoreModule",
-        "genericSig": "<τ_0_0 : DriveKitCoreModule.DKBaseModule>",
-        "sugared_genericSig": "<Self : DriveKitCoreModule.DKBaseModule>",
         "declAttributes": [
           "AccessControl"
         ],
@@ -23645,13 +22702,57 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DKRegionMonitoringModule",
+        "printedName": "DKRegionMonitoringModule",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "reset",
+            "printedName": "reset()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18DriveKitCoreModule018DKRegionMonitoringD0P5resetyyF",
+            "mangledName": "$s18DriveKitCoreModule018DKRegionMonitoringD0P5resetyyF",
+            "moduleName": "DriveKitCoreModule",
+            "genericSig": "<τ_0_0 where τ_0_0 : DriveKitCoreModule.DKRegionMonitoringModule>",
+            "sugared_genericSig": "<Self where Self : DriveKitCoreModule.DKRegionMonitoringModule>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:18DriveKitCoreModule018DKRegionMonitoringD0P",
+        "mangledName": "$s18DriveKitCoreModule018DKRegionMonitoringD0P",
+        "moduleName": "DriveKitCoreModule",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
-            "name": "DKBaseModule",
-            "printedName": "DKBaseModule",
-            "usr": "s:18DriveKitCoreModule06DKBaseD0P",
-            "mangledName": "$s18DriveKitCoreModule06DKBaseD0P"
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           }
         ]
       },
@@ -23758,71 +22859,12 @@
             "protocolReq": true,
             "reqNewWitnessTableEntry": true,
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "getBeaconLocationRequestIdentifierPrefix",
-            "printedName": "getBeaconLocationRequestIdentifierPrefix()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule022DKStolenVehicleLocatorD0P40getBeaconLocationRequestIdentifierPrefixSSyF",
-            "mangledName": "$s18DriveKitCoreModule022DKStolenVehicleLocatorD0P40getBeaconLocationRequestIdentifierPrefixSSyF",
-            "moduleName": "DriveKitCoreModule",
-            "genericSig": "<τ_0_0 where τ_0_0 : DriveKitCoreModule.DKStolenVehicleLocatorModule>",
-            "sugared_genericSig": "<Self where Self : DriveKitCoreModule.DKStolenVehicleLocatorModule>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "processBeaconLocationRequestResponse",
-            "printedName": "processBeaconLocationRequestResponse(data:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Foundation.Data?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule022DKStolenVehicleLocatorD0P36processBeaconLocationRequestResponse4datay10Foundation4DataVSg_tF",
-            "mangledName": "$s18DriveKitCoreModule022DKStolenVehicleLocatorD0P36processBeaconLocationRequestResponse4datay10Foundation4DataVSg_tF",
-            "moduleName": "DriveKitCoreModule",
-            "genericSig": "<τ_0_0 where τ_0_0 : DriveKitCoreModule.DKStolenVehicleLocatorModule>",
-            "sugared_genericSig": "<Self where Self : DriveKitCoreModule.DKStolenVehicleLocatorModule>",
-            "protocolReq": true,
-            "reqNewWitnessTableEntry": true,
-            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Protocol",
         "usr": "s:18DriveKitCoreModule022DKStolenVehicleLocatorD0P",
         "mangledName": "$s18DriveKitCoreModule022DKStolenVehicleLocatorD0P",
         "moduleName": "DriveKitCoreModule",
-        "genericSig": "<τ_0_0 : DriveKitCoreModule.DKBaseModule>",
-        "sugared_genericSig": "<Self : DriveKitCoreModule.DKBaseModule>",
         "declAttributes": [
           "AccessControl"
         ],
@@ -23840,13 +22882,6 @@
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
             "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "DKBaseModule",
-            "printedName": "DKBaseModule",
-            "usr": "s:18DriveKitCoreModule06DKBaseD0P",
-            "mangledName": "$s18DriveKitCoreModule06DKBaseD0P"
           }
         ]
       },
@@ -24893,6 +23928,16 @@
             "usr": "s:SE",
             "mangledName": "$sSE"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DriveKitCoreModule",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -27241,6 +26286,312 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DriveKitCoreModule",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SVLLog",
+        "printedName": "SVLLog",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SVLLog",
+                "printedName": "DriveKitCoreModule.SVLLog",
+                "usr": "s:18DriveKitCoreModule6SVLLogC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18DriveKitCoreModule6SVLLogC6sharedACvpZ",
+            "mangledName": "$s18DriveKitCoreModule6SVLLogC6sharedACvpZ",
+            "moduleName": "DriveKitCoreModule",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SVLLog",
+                    "printedName": "DriveKitCoreModule.SVLLog",
+                    "usr": "s:18DriveKitCoreModule6SVLLogC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18DriveKitCoreModule6SVLLogC6sharedACvgZ",
+                "mangledName": "$s18DriveKitCoreModule6SVLLogC6sharedACvgZ",
+                "moduleName": "DriveKitCoreModule",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "currentDetectedLogFile",
+            "printedName": "currentDetectedLogFile",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvp",
+            "mangledName": "$s18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvp",
+            "moduleName": "DriveKitCoreModule",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvg",
+                "mangledName": "$s18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvg",
+                "moduleName": "DriveKitCoreModule",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "currentPostedLogFile",
+            "printedName": "currentPostedLogFile",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvp",
+            "mangledName": "$s18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvp",
+            "moduleName": "DriveKitCoreModule",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvg",
+                "mangledName": "$s18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvg",
+                "moduleName": "DriveKitCoreModule",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "enableLogging",
+            "printedName": "enableLogging()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18DriveKitCoreModule6SVLLogC13enableLoggingyyF",
+            "mangledName": "$s18DriveKitCoreModule6SVLLogC13enableLoggingyyF",
+            "moduleName": "DriveKitCoreModule",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "disableLogging",
+            "printedName": "disableLogging()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18DriveKitCoreModule6SVLLogC14disableLoggingyyF",
+            "mangledName": "$s18DriveKitCoreModule6SVLLogC14disableLoggingyyF",
+            "moduleName": "DriveKitCoreModule",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "writeDetectedCSVLine",
+            "printedName": "writeDetectedCSVLine(line:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18DriveKitCoreModule6SVLLogC20writeDetectedCSVLine4lineySS_tF",
+            "mangledName": "$s18DriveKitCoreModule6SVLLogC20writeDetectedCSVLine4lineySS_tF",
+            "moduleName": "DriveKitCoreModule",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "writePostedCSVLine",
+            "printedName": "writePostedCSVLine(line:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:18DriveKitCoreModule6SVLLogC18writePostedCSVLine4lineySS_tF",
+            "mangledName": "$s18DriveKitCoreModule6SVLLogC18writePostedCSVLine4lineySS_tF",
+            "moduleName": "DriveKitCoreModule",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:18DriveKitCoreModule6SVLLogC",
+        "mangledName": "$s18DriveKitCoreModule6SVLLogC",
+        "moduleName": "DriveKitCoreModule",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -32353,16 +31704,6 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "DriveKitCoreModule",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
         "kind": "TypeDecl",
         "name": "AccessRightListener",
         "printedName": "AccessRightListener",
@@ -33331,312 +32672,6 @@
         ]
       },
       {
-        "kind": "TypeDecl",
-        "name": "SVLLog",
-        "printedName": "SVLLog",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "shared",
-            "printedName": "shared",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "SVLLog",
-                "printedName": "DriveKitCoreModule.SVLLog",
-                "usr": "s:18DriveKitCoreModule6SVLLogC"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule6SVLLogC6sharedACvpZ",
-            "mangledName": "$s18DriveKitCoreModule6SVLLogC6sharedACvpZ",
-            "moduleName": "DriveKitCoreModule",
-            "static": true,
-            "declAttributes": [
-              "HasInitialValue",
-              "Final",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "isLet": true,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "SVLLog",
-                    "printedName": "DriveKitCoreModule.SVLLog",
-                    "usr": "s:18DriveKitCoreModule6SVLLogC"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule6SVLLogC6sharedACvgZ",
-                "mangledName": "$s18DriveKitCoreModule6SVLLogC6sharedACvgZ",
-                "moduleName": "DriveKitCoreModule",
-                "static": true,
-                "implicit": true,
-                "declAttributes": [
-                  "Final"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "currentDetectedLogFile",
-            "printedName": "currentDetectedLogFile",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Foundation.URL?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "URL",
-                    "printedName": "Foundation.URL",
-                    "usr": "s:10Foundation3URLV"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvp",
-            "mangledName": "$s18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "SetterAccess",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Foundation.URL?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "URL",
-                        "printedName": "Foundation.URL",
-                        "usr": "s:10Foundation3URLV"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvg",
-                "mangledName": "$s18DriveKitCoreModule6SVLLogC22currentDetectedLogFile10Foundation3URLVSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "currentPostedLogFile",
-            "printedName": "currentPostedLogFile",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Foundation.URL?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "URL",
-                    "printedName": "Foundation.URL",
-                    "usr": "s:10Foundation3URLV"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvp",
-            "mangledName": "$s18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "SetterAccess",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "Foundation.URL?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "URL",
-                        "printedName": "Foundation.URL",
-                        "usr": "s:10Foundation3URLV"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvg",
-                "mangledName": "$s18DriveKitCoreModule6SVLLogC20currentPostedLogFile10Foundation3URLVSgvg",
-                "moduleName": "DriveKitCoreModule",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Function",
-            "name": "enableLogging",
-            "printedName": "enableLogging()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule6SVLLogC13enableLoggingyyF",
-            "mangledName": "$s18DriveKitCoreModule6SVLLogC13enableLoggingyyF",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "disableLogging",
-            "printedName": "disableLogging()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule6SVLLogC14disableLoggingyyF",
-            "mangledName": "$s18DriveKitCoreModule6SVLLogC14disableLoggingyyF",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "writeDetectedCSVLine",
-            "printedName": "writeDetectedCSVLine(line:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule6SVLLogC20writeDetectedCSVLine4lineySS_tF",
-            "mangledName": "$s18DriveKitCoreModule6SVLLogC20writeDetectedCSVLine4lineySS_tF",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "writePostedCSVLine",
-            "printedName": "writePostedCSVLine(line:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:18DriveKitCoreModule6SVLLogC18writePostedCSVLine4lineySS_tF",
-            "mangledName": "$s18DriveKitCoreModule6SVLLogC18writePostedCSVLine4lineySS_tF",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Class",
-        "usr": "s:18DriveKitCoreModule6SVLLogC",
-        "mangledName": "$s18DriveKitCoreModule6SVLLogC",
-        "moduleName": "DriveKitCoreModule",
-        "declAttributes": [
-          "AccessControl"
-        ],
-        "hasMissingDesignatedInitializers": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "DriveKitCoreModule",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
         "kind": "Import",
         "name": "CoreData",
         "printedName": "CoreData",
@@ -34289,13 +33324,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "CVAttachmentValueRepresentable",
-            "printedName": "CVAttachmentValueRepresentable",
-            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
-            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "JSONSubscriptType",
             "printedName": "JSONSubscriptType",
             "usr": "s:24DriveKitNetworkingModule17JSONSubscriptTypeP",
@@ -34916,13 +33944,6 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "CVAttachmentValueRepresentable",
-            "printedName": "CVAttachmentValueRepresentable",
-            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
-            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "_FormatSpecifiable",
             "printedName": "_FormatSpecifiable",
             "children": [
@@ -35005,20 +34026,6 @@
             "printedName": "Comparable",
             "usr": "s:SL",
             "mangledName": "$sSL"
-          },
-          {
-            "kind": "Conformance",
-            "name": "ConvertibleFromBytes",
-            "printedName": "ConvertibleFromBytes",
-            "usr": "s:s20ConvertibleFromBytesP",
-            "mangledName": "$ss20ConvertibleFromBytesP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "ConvertibleToBytes",
-            "printedName": "ConvertibleToBytes",
-            "usr": "s:s18ConvertibleToBytesP",
-            "mangledName": "$ss18ConvertibleToBytesP"
           },
           {
             "kind": "Conformance",
@@ -35498,7 +34505,8 @@
         "moduleName": "Foundation",
         "declAttributes": [
           "SynthesizedProtocol",
-          "NonSendable"
+          "NonSendable",
+          "Sendable"
         ],
         "isExternal": true,
         "conformances": [
@@ -35951,13 +34959,6 @@
         ],
         "isExternal": true,
         "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "CVAttachmentValueRepresentable",
-            "printedName": "CVAttachmentValueRepresentable",
-            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
-            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
-          },
           {
             "kind": "Conformance",
             "name": "ContiguousBytes",
@@ -36871,13 +35872,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "ConvertibleToBytes",
-            "printedName": "ConvertibleToBytes",
-            "usr": "s:s18ConvertibleToBytesP",
-            "mangledName": "$ss18ConvertibleToBytesP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -37183,6 +36177,7 @@
           "ObjC",
           "SynthesizedProtocol",
           "NonSendable",
+          "Sendable",
           "Dynamic"
         ],
         "superclassUsr": "c:objc(cs)NSFormatter",
@@ -37269,236 +36264,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          }
-        ]
-      },
-      {
-        "kind": "TypeDecl",
-        "name": "Date",
-        "printedName": "Date",
-        "children": [
-          {
-            "kind": "Var",
-            "name": "timestampInMs",
-            "printedName": "timestampInMs",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Int64",
-                "printedName": "Swift.Int64",
-                "usr": "s:s5Int64V"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:10Foundation4DateV18DriveKitCoreModuleE13timestampInMss5Int64Vvp",
-            "mangledName": "$s10Foundation4DateV18DriveKitCoreModuleE13timestampInMss5Int64Vvp",
-            "moduleName": "DriveKitCoreModule",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int64",
-                    "printedName": "Swift.Int64",
-                    "usr": "s:s5Int64V"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:10Foundation4DateV18DriveKitCoreModuleE13timestampInMss5Int64Vvg",
-                "mangledName": "$s10Foundation4DateV18DriveKitCoreModuleE13timestampInMss5Int64Vvg",
-                "moduleName": "DriveKitCoreModule",
-                "isFromExtension": true,
-                "accessorKind": "get"
-              }
-            ]
-          }
-        ],
-        "declKind": "Struct",
-        "usr": "s:10Foundation4DateV",
-        "mangledName": "$s10Foundation4DateV",
-        "moduleName": "Foundation",
-        "intro_Macosx": "10.10",
-        "intro_iOS": "8.0",
-        "intro_tvOS": "9.0",
-        "intro_watchOS": "2.0",
-        "declAttributes": [
-          "Available",
-          "Available",
-          "Available",
-          "Available"
-        ],
-        "isExternal": true,
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "CVAttachmentValueRepresentable",
-            "printedName": "CVAttachmentValueRepresentable",
-            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
-            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "ReferenceConvertible",
-            "printedName": "ReferenceConvertible",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "ReferenceType",
-                "printedName": "ReferenceType",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "NSDate",
-                    "printedName": "Foundation.NSDate",
-                    "usr": "c:objc(cs)NSDate"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:10Foundation20ReferenceConvertibleP",
-            "mangledName": "$s10Foundation20ReferenceConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Comparable",
-            "printedName": "Comparable",
-            "usr": "s:SL",
-            "mangledName": "$sSL"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomReflectable",
-            "printedName": "CustomReflectable",
-            "usr": "s:s17CustomReflectableP",
-            "mangledName": "$ss17CustomReflectableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Encodable",
-            "printedName": "Encodable",
-            "usr": "s:SE",
-            "mangledName": "$sSE"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Equatable",
-            "printedName": "Equatable",
-            "usr": "s:SQ",
-            "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Hashable",
-            "printedName": "Hashable",
-            "usr": "s:SH",
-            "mangledName": "$sSH"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Strideable",
-            "printedName": "Strideable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "Stride",
-                "printedName": "Stride",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Double",
-                    "printedName": "Swift.Double",
-                    "usr": "s:Sd"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:Sx",
-            "mangledName": "$sSx"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_CustomPlaygroundQuickLookable",
-            "printedName": "_CustomPlaygroundQuickLookable",
-            "usr": "s:s30_CustomPlaygroundQuickLookableP",
-            "mangledName": "$ss30_CustomPlaygroundQuickLookableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_ObjectiveCBridgeable",
-            "printedName": "_ObjectiveCBridgeable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "_ObjectiveCType",
-                "printedName": "_ObjectiveCType",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "NSDate",
-                    "printedName": "Foundation.NSDate",
-                    "usr": "c:objc(cs)NSDate"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:s21_ObjectiveCBridgeableP",
-            "mangledName": "$ss21_ObjectiveCBridgeableP"
           }
         ]
       },
@@ -37734,6 +36499,7 @@
           "ObjC",
           "SynthesizedProtocol",
           "NonSendable",
+          "Sendable",
           "Dynamic"
         ],
         "superclassUsr": "c:objc(cs)NSObject",
@@ -37870,34 +36636,6 @@
                 "accessorKind": "get"
               }
             ]
-          },
-          {
-            "kind": "Function",
-            "name": "convertToType",
-            "printedName": "convertToType()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "τ_1_0?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "GenericTypeParam",
-                    "printedName": "τ_1_0"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:Sq18DriveKitCoreModule10Foundation4DataVRszlE13convertToTypeqd__SgySeRd__SERd__lF",
-            "mangledName": "$sSq18DriveKitCoreModule10Foundation4DataVRszlE13convertToTypeqd__SgySeRd__SERd__lF",
-            "moduleName": "DriveKitCoreModule",
-            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 == Foundation.Data, τ_1_0 : Swift.Decodable, τ_1_0 : Swift.Encodable>",
-            "sugared_genericSig": "<Wrapped, T where Wrapped == Foundation.Data, T : Swift.Decodable, T : Swift.Encodable>",
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Enum",
@@ -38549,6 +37287,7 @@
         "declAttributes": [
           "ObjC",
           "SynthesizedProtocol",
+          "Sendable",
           "HasMissingDesignatedInitializers",
           "Dynamic"
         ],
@@ -38746,14 +37485,14 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/DriveKit.swift",
       "kind": "BooleanLiteral",
-      "offset": 11788,
+      "offset": 12422,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/DriveKit.swift",
       "kind": "StringLiteral",
-      "offset": 19626,
+      "offset": 21617,
       "length": 19,
       "value": "\"DKAutoInitEnabled\""
     },
@@ -39033,35 +37772,35 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/sdkDiagnosis\/DKSDKDiagnosisOperation.swift",
       "kind": "IntegerLiteral",
-      "offset": 340,
+      "offset": 319,
       "length": 6,
       "value": "86400"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/sdkDiagnosis\/DKSDKDiagnosisOperation.swift",
       "kind": "FloatLiteral",
-      "offset": 406,
+      "offset": 385,
       "length": 4,
       "value": "26.0"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/sdkDiagnosis\/DKSDKDiagnosisOperation.swift",
       "kind": "BooleanLiteral",
-      "offset": 730,
+      "offset": 709,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/sdkDiagnosis\/DKSDKDiagnosisOperation.swift",
       "kind": "BooleanLiteral",
-      "offset": 771,
+      "offset": 750,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/sdkDiagnosis\/DKSDKDiagnosisOperation.swift",
       "kind": "BooleanLiteral",
-      "offset": 817,
+      "offset": 796,
       "length": 5,
       "value": "false"
     },
@@ -39085,13 +37824,6 @@
       "offset": 548,
       "length": 13,
       "value": "\"en_US_POSIX\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/utils\/DateUtils.swift",
-      "kind": "IntegerLiteral",
-      "offset": 660,
-      "length": 5,
-      "value": "1000"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/notifications\/DriveKitUserNotificationCenterDelegate.swift",
@@ -39201,14 +37933,14 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/permissions\/DKDiagnosisHelper.swift",
       "kind": "FloatLiteral",
-      "offset": 5743,
+      "offset": 6097,
       "length": 3,
       "value": "0.1"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/permissions\/DKDiagnosisHelper.swift",
       "kind": "IntegerLiteral",
-      "offset": 10464,
+      "offset": 11162,
       "length": 1,
       "value": "3"
     },
@@ -39383,14 +38115,14 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/DriveKitLog.swift",
       "kind": "StringLiteral",
-      "offset": 15872,
+      "offset": 15861,
       "length": 7,
       "value": "\"ERROR\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/DriveKitLog.swift",
       "kind": "StringLiteral",
-      "offset": 15896,
+      "offset": 15885,
       "length": 6,
       "value": "\"INFO\""
     },
@@ -39948,6 +38680,76 @@
       "value": "\"DK\/\""
     },
     {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "StringLiteral",
+      "offset": 413,
+      "length": 19,
+      "value": "\"log-svl-detected-\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "StringLiteral",
+      "offset": 474,
+      "length": 17,
+      "value": "\"log-svl-posted-\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "StringLiteral",
+      "offset": 534,
+      "length": 24,
+      "value": "\"svl_logging_preference\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "IntegerLiteral",
+      "offset": 703,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "IntegerLiteral",
+      "offset": 753,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "IntegerLiteral",
+      "offset": 859,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "StringLiteral",
+      "offset": 987,
+      "length": 10,
+      "value": "\"svl-logs\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1053,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "StringLiteral",
+      "offset": 1236,
+      "length": 13,
+      "value": "\"en_US_POSIX\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
+      "kind": "StringLiteral",
+      "offset": 1358,
+      "length": 12,
+      "value": "\"yyyy-MM-dd\""
+    },
+    {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/installationId\/InstallationIdManager.swift",
       "kind": "StringLiteral",
       "offset": 380,
@@ -39999,49 +38801,49 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/RequestDelegate.swift",
       "kind": "IntegerLiteral",
-      "offset": 1296,
+      "offset": 1181,
       "length": 9,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/RequestDelegate.swift",
       "kind": "IntegerLiteral",
-      "offset": 1315,
+      "offset": 1200,
       "length": 15,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/RequestDelegate.swift",
       "kind": "IntegerLiteral",
-      "offset": 1340,
+      "offset": 1225,
       "length": 9,
       "value": "3"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/RequestDelegate.swift",
       "kind": "IntegerLiteral",
-      "offset": 1359,
+      "offset": 1244,
       "length": 11,
       "value": "4"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/RequestDelegate.swift",
       "kind": "IntegerLiteral",
-      "offset": 1380,
+      "offset": 1265,
       "length": 11,
       "value": "5"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/RequestDelegate.swift",
       "kind": "IntegerLiteral",
-      "offset": 1401,
+      "offset": 1286,
       "length": 12,
       "value": "6"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/RequestDelegate.swift",
       "kind": "IntegerLiteral",
-      "offset": 1423,
+      "offset": 1308,
       "length": 12,
       "value": "7"
     },
@@ -40076,217 +38878,217 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "Dictionary",
-      "offset": 532,
+      "offset": 441,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 856,
+      "offset": 765,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "Array",
-      "offset": 965,
+      "offset": 874,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 1069,
+      "offset": 978,
       "length": 44,
       "value": "\"com.drivequant.drivekit-core.delegateQueue\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 2714,
+      "offset": 2623,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "Array",
-      "offset": 2760,
+      "offset": 2669,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 7962,
+      "offset": 7871,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8037,
+      "offset": 7946,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 8163,
+      "offset": 8072,
       "length": 15,
       "value": "\"Unknown error\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8232,
+      "offset": 8141,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8239,
+      "offset": 8148,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 8488,
+      "offset": 8397,
       "length": 107,
       "value": "\"Error response received for network task with identifier \""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 8559,
+      "offset": 8468,
       "length": 3,
       "value": "\" and http status code \""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 8594,
+      "offset": 8503,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 8873,
+      "offset": 8782,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10279,
+      "offset": 10188,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10286,
+      "offset": 10195,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 10370,
+      "offset": 10279,
       "length": 66,
       "value": "\"Response received for network task with identifier \""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 10435,
+      "offset": 10344,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 10872,
+      "offset": 10692,
       "length": 107,
       "value": "\"Error response received for network task with identifier \""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 10943,
+      "offset": 10763,
       "length": 3,
       "value": "\" and http status code \""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "StringLiteral",
-      "offset": 10978,
+      "offset": 10798,
       "length": 1,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14033,
+      "offset": 13853,
       "length": 3,
       "value": "401"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14095,
+      "offset": 13915,
       "length": 3,
       "value": "403"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14151,
+      "offset": 13971,
       "length": 3,
       "value": "429"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14242,
+      "offset": 14062,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14249,
+      "offset": 14069,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14332,
+      "offset": 14152,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 14339,
+      "offset": 14159,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "Dictionary",
-      "offset": 15214,
+      "offset": 15034,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/networking\/NetworkingTaskManager.swift",
       "kind": "Dictionary",
-      "offset": 15643,
+      "offset": 15463,
       "length": 3,
       "value": "[]"
     },
@@ -40779,76 +39581,6 @@
       "offset": 3891,
       "length": 55,
       "value": "\"drivekit-different-user-id-detected-notification-name\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "StringLiteral",
-      "offset": 263,
-      "length": 19,
-      "value": "\"log-svl-detected-\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "StringLiteral",
-      "offset": 324,
-      "length": 17,
-      "value": "\"log-svl-posted-\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "StringLiteral",
-      "offset": 384,
-      "length": 24,
-      "value": "\"svl_logging_preference\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "IntegerLiteral",
-      "offset": 553,
-      "length": 1,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "IntegerLiteral",
-      "offset": 603,
-      "length": 2,
-      "value": "-1"
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "IntegerLiteral",
-      "offset": 709,
-      "length": 2,
-      "value": "-1"
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "StringLiteral",
-      "offset": 837,
-      "length": 10,
-      "value": "\"svl-logs\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "BooleanLiteral",
-      "offset": 903,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "StringLiteral",
-      "offset": 1086,
-      "length": 13,
-      "value": "\"en_US_POSIX\""
-    },
-    {
-      "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/logs\/SVLLog.swift",
-      "kind": "StringLiteral",
-      "offset": 1208,
-      "length": 12,
-      "value": "\"yyyy-MM-dd\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-core\/drivekit-core\/config\/DriveKitCoreUserDefaults.swift",
