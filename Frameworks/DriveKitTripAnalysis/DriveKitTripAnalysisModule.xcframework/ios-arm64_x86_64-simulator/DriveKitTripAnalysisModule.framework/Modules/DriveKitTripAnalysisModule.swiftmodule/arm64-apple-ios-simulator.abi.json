@@ -24919,6 +24919,20 @@
             ],
             "usr": "s:SY",
             "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -28365,28 +28379,28 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/beacon\/BeaconInfoManager.swift",
       "kind": "StringLiteral",
-      "offset": 394,
+      "offset": 411,
       "length": 15,
       "value": "\"beaconBattery\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/beacon\/BeaconInfoManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 465,
+      "offset": 482,
       "length": 3,
       "value": "500"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/beacon\/BeaconInfoManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 561,
+      "offset": 578,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/beacon\/BeaconInfoManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 593,
+      "offset": 610,
       "length": 5,
       "value": "false"
     },
@@ -28834,28 +28848,28 @@
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/recorder\/RecorderState.swift",
       "kind": "IntegerLiteral",
-      "offset": 805,
+      "offset": 815,
       "length": 8,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/recorder\/RecorderState.swift",
       "kind": "IntegerLiteral",
-      "offset": 815,
+      "offset": 825,
       "length": 7,
       "value": "2"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/recorder\/RecorderState.swift",
       "kind": "IntegerLiteral",
-      "offset": 824,
+      "offset": 834,
       "length": 8,
       "value": "3"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/drivekit-trip-analysis\/service\/recorder\/RecorderState.swift",
       "kind": "IntegerLiteral",
-      "offset": 834,
+      "offset": 844,
       "length": 7,
       "value": "4"
     },

@@ -1,78 +1,77 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
-// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name DriveKitBeaconUtilsModule
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-upcoming-feature StrictConcurrency -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name DriveKitBeaconUtilsModule
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import CoreBluetooth
 import CoreLocation
 import DriveKitCoreModule
-import DriveKitRegionMonitoringUtilsModule
+@preconcurrency import DriveKitRegionMonitoringUtilsModule
 import Foundation
 import Swift
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
-public enum BeaconInfoResult {
+public enum BeaconInfoResult : Swift::Sendable {
   case success(batteryLevel: Swift::Int, estimatedDistance: Swift::Double, rssi: Swift::Double, txPower: Swift::Int)
   case error
 }
-@objc @_inheritsConvenienceInitializers public class DKBeaconScanner : ObjectiveC::NSObject {
-  public static var beaconConfigList: [any DriveKitBeaconUtilsModule::DKBeaconConfig]
-  public typealias BeaconsFound = (_ beacons: [CoreLocation::CLBeacon]) -> Swift::Void
-  public typealias BeaconInfoScanResult = (_ result: DriveKitBeaconUtilsModule::BeaconInfoResult) -> Swift::Void
-  final public let beacons: _Concurrency::AsyncStream<DriveKitRegionMonitoringUtilsModule::DKBeaconScanResults>
-  @objc override dynamic public init()
+@objc @_inheritsConvenienceInitializers @_Concurrency::MainActor public class DKBeaconScanner : ObjectiveC::NSObject {
+  public typealias BeaconsFound = @_Concurrency::MainActor @Sendable (_ beacons: [CoreLocation::CLBeacon]) -> Swift::Void
+  public typealias BeaconInfoScanResult = @_Concurrency::MainActor @Sendable (_ result: DriveKitBeaconUtilsModule::BeaconInfoResult) -> Swift::Void
+  @_Concurrency::MainActor final public let beacons: _Concurrency::AsyncStream<DriveKitRegionMonitoringUtilsModule::DKBeaconScanResults>
+  @_Concurrency::MainActor @objc override dynamic public init()
   @objc deinit
   @available(iOS 17.0, *)
-  public func startBeaconScanWithRMU(beacons: [DriveKitBeaconUtilsModule::DKBeacon], useMajorMinor: Swift::Bool)
+  @_Concurrency::MainActor public func startBeaconScanWithRMU(beacons: [DriveKitBeaconUtilsModule::DKBeacon], useMajorMinor: Swift::Bool)
   @available(iOS, deprecated: 17.0, message: "Use startBeaconScanWithRMU method instead")
-  public func startBeaconScan(beacons: [DriveKitBeaconUtilsModule::DKBeacon], useMajorMinor: Swift::Bool, completion: @escaping DriveKitBeaconUtilsModule::DKBeaconScanner.DriveKitBeaconUtilsModule::BeaconsFound)
+  @_Concurrency::MainActor public func startBeaconScan(beacons: [DriveKitBeaconUtilsModule::DKBeacon], useMajorMinor: Swift::Bool, completion: @escaping DriveKitBeaconUtilsModule::DKBeaconScanner.DriveKitBeaconUtilsModule::BeaconsFound)
   @available(iOS 17.0, *)
-  public func stopBeaconScanWithRMU()
+  @_Concurrency::MainActor public func stopBeaconScanWithRMU()
   @available(iOS, deprecated: 17.0, message: "Use stopBeaconScanWithRMU method instead")
-  public func stopBeaconScan()
-  public func startBeaconInfoScan(configurations: [any DriveKitBeaconUtilsModule::DKBeaconConfig] = DKBeaconScanner.beaconConfigList, completion: @escaping DriveKitBeaconUtilsModule::DKBeaconScanner.DriveKitBeaconUtilsModule::BeaconInfoScanResult)
-  public func stopBeaconInfoScan()
+  @_Concurrency::MainActor public func stopBeaconScan()
+  @_Concurrency::MainActor public func startBeaconInfoScan(completion: @escaping DriveKitBeaconUtilsModule::DKBeaconScanner.DriveKitBeaconUtilsModule::BeaconInfoScanResult)
+  @_Concurrency::MainActor public func stopBeaconInfoScan()
 }
-extension DriveKitBeaconUtilsModule::DKBeaconScanner : CoreLocation::CLLocationManagerDelegate {
-  @objc dynamic public func locationManager(_ manager: CoreLocation::CLLocationManager, didRange beacons: [CoreLocation::CLBeacon], satisfying beaconConstraint: CoreLocation::CLBeaconIdentityConstraint)
+extension DriveKitBeaconUtilsModule::DKBeaconScanner : @_Concurrency::MainActor CoreLocation::CLLocationManagerDelegate {
+  @_Concurrency::MainActor @objc dynamic public func locationManager(_ manager: CoreLocation::CLLocationManager, didRange beacons: [CoreLocation::CLBeacon], satisfying beaconConstraint: CoreLocation::CLBeaconIdentityConstraint)
 }
-extension DriveKitBeaconUtilsModule::DKBeaconScanner : CoreBluetooth::CBCentralManagerDelegate {
-  @objc dynamic public func centralManagerDidUpdateState(_ centralManager: CoreBluetooth::CBCentralManager)
-  @objc dynamic public func centralManager(_ central: CoreBluetooth::CBCentralManager, didDiscover peripheral: CoreBluetooth::CBPeripheral, advertisementData: [Swift::String : Any], rssi RSSI: Foundation::NSNumber)
+extension DriveKitBeaconUtilsModule::DKBeaconScanner : @_Concurrency::MainActor CoreBluetooth::CBCentralManagerDelegate {
+  @_Concurrency::MainActor @objc dynamic public func centralManagerDidUpdateState(_ centralManager: CoreBluetooth::CBCentralManager)
+  @_Concurrency::MainActor @objc dynamic public func centralManager(_ central: CoreBluetooth::CBCentralManager, didDiscover peripheral: CoreBluetooth::CBPeripheral, advertisementData: [Swift::String : Any], rssi RSSI: Foundation::NSNumber)
 }
 @available(iOS 17.0, *)
 extension DriveKitBeaconUtilsModule::DKBeaconScanner : DriveKitRegionMonitoringUtilsModule::DKBeaconScanResultsDelegate {
-  public func beaconDetected(beaconScanResults: DriveKitRegionMonitoringUtilsModule::DKBeaconScanResults)
+  nonisolated public func beaconDetected(beaconScanResults: DriveKitRegionMonitoringUtilsModule::DKBeaconScanResults)
 }
-public protocol DKBeaconConfig {
+public protocol DKBeaconConfig : Swift::Sendable {
   var serviceUuid: Swift::String { get }
   var batteryLevelPositionInService: Swift::Int { get }
   var rssiAtOneMeter: Swift::Int { get }
 }
-@objc @_inheritsConvenienceInitializers public class DKKontaktBeacon : ObjectiveC::NSObject, DriveKitBeaconUtilsModule::DKBeaconConfig {
-  public var serviceUuid: Swift::String
-  public var batteryLevelPositionInService: Swift::Int
-  public var rssiAtOneMeter: Swift::Int
+@objc @_inheritsConvenienceInitializers final public class DKKontaktBeacon : ObjectiveC::NSObject, DriveKitBeaconUtilsModule::DKBeaconConfig {
+  final public let serviceUuid: Swift::String
+  final public let batteryLevelPositionInService: Swift::Int
+  final public let rssiAtOneMeter: Swift::Int
   @objc override dynamic public init()
   @objc deinit
 }
-@objc @_inheritsConvenienceInitializers public class DKKontaktProBeacon : ObjectiveC::NSObject, DriveKitBeaconUtilsModule::DKBeaconConfig {
-  public var serviceUuid: Swift::String
-  public var batteryLevelPositionInService: Swift::Int
-  public var rssiAtOneMeter: Swift::Int
+@objc @_inheritsConvenienceInitializers final public class DKKontaktProBeacon : ObjectiveC::NSObject, DriveKitBeaconUtilsModule::DKBeaconConfig {
+  final public let serviceUuid: Swift::String
+  final public let batteryLevelPositionInService: Swift::Int
+  final public let rssiAtOneMeter: Swift::Int
   @objc override dynamic public init()
   @objc deinit
 }
-@objc public class DKFeasycomBeacon : ObjectiveC::NSObject, DriveKitBeaconUtilsModule::DKBeaconConfig {
+@objc final public class DKFeasycomBeacon : ObjectiveC::NSObject, DriveKitBeaconUtilsModule::DKBeaconConfig {
   public init(rssiAt1m: Swift::Int = -65)
-  public var serviceUuid: Swift::String
-  public var batteryLevelPositionInService: Swift::Int
-  public var rssiAtOneMeter: Swift::Int {
+  final public let serviceUuid: Swift::String
+  final public let batteryLevelPositionInService: Swift::Int
+  final public var rssiAtOneMeter: Swift::Int {
     get
   }
   @objc deinit
 }
-@objc public class DKBeacon : ObjectiveC::NSObject {
+@objc final public class DKBeacon : ObjectiveC::NSObject, Swift::Sendable {
   final public let uniqueId: Swift::String?
   final public let proximityUuid: Swift::String
   final public let major: Swift::Int
@@ -80,3 +79,4 @@ public protocol DKBeaconConfig {
   public init(uniqueId: Swift::String?, proximityUuid: Swift::String, major: Swift::Int, minor: Swift::Int)
   @objc deinit
 }
+extension DriveKitBeaconUtilsModule::DKBeaconScanner : Swift::Sendable {}

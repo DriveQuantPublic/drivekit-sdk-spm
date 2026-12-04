@@ -14,15 +14,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		1odVV+tiwsKRkn3EzaraE7GXzgk=
+		tnI//QK8maEqTA4kJZVmEMJUEF8=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		uTvkcs6pJ1+rBkPfC2eAf7lAf88=
+		PS0aPOEplhLMJpJv40iMo8R3gfI=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		EfBJTKieeTuirtKVmG20Yo91RQY=
+		9JjC7Iu5XXDZxTur18dit2wIU94=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -30,19 +30,19 @@
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		EfBJTKieeTuirtKVmG20Yo91RQY=
+		9JjC7Iu5XXDZxTur18dit2wIU94=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		JzcUx/ACormjsyCNB5TZQAlOwIc=
+		7NaGG1M6g8/rX37xepZ5ZUlRcEk=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		uTvkcs6pJ1+rBkPfC2eAf7lAf88=
+		PS0aPOEplhLMJpJv40iMo8R3gfI=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		mqcpNDLn3b9khMa2T3ElRien0/4=
+		OxwTtZWdiNoYDtN+u9IB/wgFmoQ=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		mqcpNDLn3b9khMa2T3ElRien0/4=
+		OxwTtZWdiNoYDtN+u9IB/wgFmoQ=
 		</data>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		y9usZnbcxaoPxHbVV0G6Z4dMAbo=
+		gmvjPEyvpOgB5Fb5zivNGTHSXuM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -89,14 +89,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LaposCajZcXh4qH+VCm2iFo6LooOyBB9/ryAz7LWqfM=
+			eo6PGHOJWrZk6xlgyZwV/xlFkcO254jGpdWw6E+ZvD0=
 			</data>
 		</dict>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v5Ur+p4b9Xu5n5iRtpL0uezEFWtXi3oQ2Oav+dxX+Ls=
+			yLudWftEexlXUZem013Eqg6RapIe2WSvTyIp4Njh1S8=
 			</data>
 		</dict>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -110,28 +110,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			v5Ur+p4b9Xu5n5iRtpL0uezEFWtXi3oQ2Oav+dxX+Ls=
+			yLudWftEexlXUZem013Eqg6RapIe2WSvTyIp4Njh1S8=
 			</data>
 		</dict>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HozwfXASf7V4lmXTuJa3z7MLip3TBUOHaxBuz27G63I=
+			zpZWsnMsw++QQjKn/8RU7pIHrblCebt9jU5Tu77AlLc=
 			</data>
 		</dict>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LaposCajZcXh4qH+VCm2iFo6LooOyBB9/ryAz7LWqfM=
+			eo6PGHOJWrZk6xlgyZwV/xlFkcO254jGpdWw6E+ZvD0=
 			</data>
 		</dict>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			N7C8k4nVNX+/fgI3XmDBnMtvSTmuzA29ne6n1mG5ExU=
+			kYrRts2OwiXoTvfVnobwWwAEpMD5dcUhCELBNIMh2eM=
 			</data>
 		</dict>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -145,14 +145,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N7C8k4nVNX+/fgI3XmDBnMtvSTmuzA29ne6n1mG5ExU=
+			kYrRts2OwiXoTvfVnobwWwAEpMD5dcUhCELBNIMh2eM=
 			</data>
 		</dict>
 		<key>Modules/DriveKitTripAnalysisModule.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6wbUzQjKQLhY/zsM7GuQCDhZzotLDTo1hzhZyZrr7Sc=
+			x2CP3wO+aJfoln6CXCRB029YareURL5rqYBoKjsGenw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

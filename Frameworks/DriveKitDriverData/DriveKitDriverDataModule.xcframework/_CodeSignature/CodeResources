@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/DriveKitDriverDataModule.framework/Info.plist</key>
 		<data>
-		BBIWzoBc1+8+kK21EMWoUdRQI0s=
+		RTo2e8R1lD2oUZBzaj8nWh7/NKQ=
 		</data>
 		<key>ios-arm64/DriveKitDriverDataModule.framework/Modules/DriveKitDriverDataModule.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitDriverDataModule.framework/DriveKitDriverDataModule</key>
 		<data>
-		k3PkUZ2FXjpuPZ7ICoMCictdT2I=
+		QJYBdKPnBppxaNvY4rqMln9+1FI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitDriverDataModule.framework/Headers/DriveKitDriverDataModule-Swift.h</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitDriverDataModule.framework/Info.plist</key>
 		<data>
-		ZAaYFkkUqYHXUxmGbpTbQ3BL4hM=
+		ydHheVJ/zMJlFlzBvaRkkZlMrmw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitDriverDataModule.framework/Modules/DriveKitDriverDataModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitDriverDataModule.framework/_CodeSignature/CodeResources</key>
 		<data>
-		HLpswnObgDwMsiVuVfEjfHFJ7Jw=
+		t+lwhsbv7lmO8bOrdA2ZP5g2BqE=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -132,7 +132,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			V/zn12Q5TW+lI3h4ufHECAZsp++Om2qvDbo8pUCj0eU=
+			F2pTf3wMCtpmnxZOKBiCBBSUVXl4xfX2Y8uI++RcwSU=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitDriverDataModule.framework/Modules/DriveKitDriverDataModule.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -181,7 +181,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WntWVUPNiflGOjXGn5z57uZ74dLOuofA6eN5ToQ7EFQ=
+			0Lwg18nkbSGlOLBsMXhppC+up4XPGDsD/WhLS/TKHIU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitDriverDataModule.framework/Headers/DriveKitDriverDataModule-Swift.h</key>
@@ -202,7 +202,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cax0a7tsRims8jJ91HfR0iPFbPqxWd0jnPGkoZPnOew=
+			2GwfPqfui2H82TvApF3dSK3ONU2jiBjDUD5TglG22wA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitDriverDataModule.framework/Modules/DriveKitDriverDataModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -279,7 +279,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NoGr/LVjzzUO8BDPVKsmJvzQoyEifYePCoitT5xSdTc=
+			q7ZIu8/LRMvGh4aTtIJYGn/735Q8emTgWB8A0oYWovQ=
 			</data>
 		</dict>
 	</dict>

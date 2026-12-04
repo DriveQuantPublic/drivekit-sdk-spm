@@ -659,7 +659,7 @@ extension DriveKitTripAnalysisModule::DriveKitTripAnalysis : DriveKitTripAnalysi
   public static func getTimestampOffset() -> Swift::Int
   @objc deinit
 }
-@objc public enum State : Swift::Int {
+@objc public enum State : Swift::Int, Swift::Sendable {
   case inactive, starting, running, stopping, sending
   public init?(rawValue: Swift::Int)
   public typealias RawValue = Swift::Int

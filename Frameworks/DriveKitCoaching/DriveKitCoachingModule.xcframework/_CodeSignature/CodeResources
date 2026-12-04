@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/DriveKitCoachingModule.framework/Info.plist</key>
 		<data>
-		rIMO4l3QJN/ZpXObQqhT4BX2HZ4=
+		hcvXpphF29TAaAf0NxlxcGjHScg=
 		</data>
 		<key>ios-arm64/DriveKitCoachingModule.framework/Modules/DriveKitCoachingModule.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitCoachingModule.framework/DriveKitCoachingModule</key>
 		<data>
-		eua58VB6S7gAAOmGYbTglI4KBNk=
+		j0Z0hwFZ+X3DFtM/cj5eeQc28uI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitCoachingModule.framework/Headers/DriveKitCoachingModule-Swift.h</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitCoachingModule.framework/Info.plist</key>
 		<data>
-		cw0GWTCjp/eqAe8a+MHKdZCg0bs=
+		kNudqjA4fPaFRs7zdP46RJrnsy8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitCoachingModule.framework/Modules/DriveKitCoachingModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/DriveKitCoachingModule.framework/_CodeSignature/CodeResources</key>
 		<data>
-		OaftaYqkcEpWvhWvKZCMeMBoy7s=
+		sEVbNW/FCcqjc8tbnr9y80ktqOw=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -132,7 +132,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M5aohHV2gNON4Umi1hQFG52iJIO095NPKDA38hTbrew=
+			VRtoAxY5i6aQ2MmWiDf34srZ5hvCAXjzpyAUF3QfjFE=
 			</data>
 		</dict>
 		<key>ios-arm64/DriveKitCoachingModule.framework/Modules/DriveKitCoachingModule.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -181,7 +181,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			j479ADqyd+mSp7RA4mg+4Hc72uKxiMJzChDC/ecYa2k=
+			hKnICiuPijAxT/EJE9Nq8SbfDyb5M2NEZubFaC4mKCA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitCoachingModule.framework/Headers/DriveKitCoachingModule-Swift.h</key>
@@ -202,7 +202,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6ailj+Kaid8YrlVKAgE88oQBz2LbAKYsHUMXbVY5CrU=
+			wl6uYjHhOPLxlvwTL0LXkW70UlV5fW/W5ud+BfbNdqM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/DriveKitCoachingModule.framework/Modules/DriveKitCoachingModule.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -279,7 +279,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			D9RgOMPyYdhXKdKeIOE+p4cc32l1kD212bPH4QEehRc=
+			zkTQI9fmgJG5f+lHRRx8FnGSMljmyboFcj0gqOdHFCM=
 			</data>
 		</dict>
 	</dict>
